@@ -12,9 +12,10 @@ out/
 docs/
 
 # Dotenv file
-.env
 /TESTING_GUIDE.md
 /graphify-out/
 
 # zkSync
 zkout/
+config.bat
+node_modules
